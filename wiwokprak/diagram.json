@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "author": "Muhammad Farid",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp1", "top": 206, "left": 48.4, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": 100.7, "left": 196.6, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo1", "top": 60, "left": 10, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp1:GND.1", "dht1:GND", "black", [ "h-14.21", "v67.2", "h201.6" ] ],
+    [ "dht1:VCC", "esp1:3V3", "red", [ "v9.6", "h-67.2", "v-28.8", "h-91.39" ] ],
+    [ "dht1:SDA", "esp1:16", "green", [ "v28.8", "h-57.5", "v96" ] ],
+    [ "servo1:PWM", "esp1:26", "green", [ "h-19.2", "v192.2" ] ],
+    [ "esp1:5V", "servo1:V+", "red", [ "h-81.41", "v-288.1" ] ],
+    [ "servo1:GND", "esp1:GND.1", "black", [ "h-9.6", "v240" ] ]
+  ],
+  "dependencies": {}
+}
