@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "3rd library") (type "KiCad") (uri "/home/xyconix11x/scripts/kicad/soil-moisture-pcb") (options "") (descr ""))
+)
